@@ -15,5 +15,7 @@ then,
 Record the number of frames it takes for your object to move from the start location you are using to the end location you are using.
 then calculate speed
 in my case square passes / every 1 second of footage = 1 kmph
+## Demo
+https://youtu.be/kOBy9kflKX0
 ## Coded in
 C#
